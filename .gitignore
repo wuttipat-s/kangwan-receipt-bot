@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.env
+oauth_client.json
+service_account.json
+.vscode/
